@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Naina Saini</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">&lt;Naina /&gt;</a>
+      <ul class="nav-links">
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="beyond.html">Beyond Coding</a></li>
+        <li><a href="off-screen-milestones.html">Milestones</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="animate-fade-in grid-2">
+      <div>
+        <h2>Get In Touch</h2>
+        <p>If you'd like to collaborate, have a question, or just want to say hi, feel free to drop a message!</p>
+        
+        <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+
+      <div>
+        <div class="contact-info">
+          <h3>Contact Information</h3>
+          <p><strong>Email:</strong> <a href="mailto:nainasaini838@gmail.com"
+              style="color: var(--primary-accent); text-decoration: none;">nainasaini838@gmail.com</a></p>
+          <p><strong>Phone:</strong> <a href="tel:6375437770"
+              style="color: var(--primary-accent); text-decoration: none;">6375437770</a></p>
+          <p><strong>Location:</strong> Alandi, Maharashtra, India</p>
+          <hr style="border: none; border-top: 1px solid var(--border-color); margin: 0.5rem 0;">
+          <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/naina-saini-8b2219372/" target="_blank"
+              rel="noopener noreferrer"
+              style="color: var(--primary-accent); text-decoration: none;">naina-saini-8b2219372</a></p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/nainasaini" target="_blank" rel="noopener noreferrer"
+              style="color: var(--primary-accent); text-decoration: none;">@nainasaini</a></p>
+        </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Naina Saini. Built with &lt;3</p>
+  </footer>
+
+</body>
+</html>
